@@ -1,0 +1,5 @@
+{
+  "name": "WasteWise AI",
+  "description": "AI-powered waste classification server for ESP32-CAM and sound modules, sorting paper, plastics, organic, and metal.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
